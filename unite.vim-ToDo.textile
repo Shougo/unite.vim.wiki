@@ -1,7 +1,3 @@
-# source側でのaction定義
-# bookmarkの実装
-# jump_listの実装
-# ヘルプの追加
 # prefixの改良
 # ユーザーカスタマイズ
 # neocomplcache対応
