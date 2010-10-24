@@ -1,5 +1,3 @@
-# ユーザーカスタマイズ
 # neocomplcache対応
-# sourceの仕様を固める
 # ドキュメントの充実
-# sourceの動的な追加
+# tags_includeのsource
