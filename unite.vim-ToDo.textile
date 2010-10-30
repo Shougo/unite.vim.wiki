@@ -1,3 +1,4 @@
 # neocomplcache対応
-# ドキュメントの充実
+# 英語ドキュメント
+# vim.orgにアップロード
 # tags_includeのsource
