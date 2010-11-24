@@ -1,4 +1,12 @@
-# neocomplcache対応
-# 英語ドキュメント
-# vim.orgにアップロード
-# tags_includeのsource
+# Ver.1.0までにやること
+## 英語ドキュメント
+## vim.orgにアップロード
+
+
+# Ver.1.1以降で実装すること
+## neocomplcache対応
+## tags_includeのsource
+## unite-launcher
+## メッセージ表示
+## unite-resume
+## unite-action
