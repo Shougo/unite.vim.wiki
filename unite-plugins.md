@@ -5,12 +5,12 @@ help
 		ヘルプを検索するsourceである。
 		作者はtsukkee氏。
 		設定例:
->
+
 		" Execute help.
 		nnoremap <C-h>  :<C-u>Unite -start-insert help<CR>
 		" Execute help by cursor keyword.
 		nnoremap <silent> g<C-h>  :<C-u>UniteWithCursorWord help<CR>
-<
+
 tags	
 		https://github.com/tsukkee/unite-tags
 		タグファイルを検索するsourceである。
