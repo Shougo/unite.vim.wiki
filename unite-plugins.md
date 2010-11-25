@@ -71,6 +71,12 @@ git_grep
 		git-grepでの検索をuniteで行うsourceである。
 		作者はsgur氏。
 
+remotefile
+		https://github.com/mattn/unite-remotefile
+		別のVimが開いているファイルを開くことができるsourceである。
+		has('clientserver')が必須。
+		作者はmattn氏。
+
 neco
 		unite上で猫を表示するためのsourceである。neocomplcacheに依存。
 		作者はujihisa氏。彼の~/.vimrcにて[ひそかに](https://github.com/ujihisa/config/commit/a1d5e08464f2679b4e156f6ddc406191dd2d90b4)存在する。
