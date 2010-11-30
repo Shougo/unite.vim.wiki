@@ -80,3 +80,17 @@ remotefile
 neco
 		unite上で猫を表示するためのsourceである。neocomplcacheに依存。
 		作者はujihisa氏。彼の~/.vimrcにて[ひそかに](https://github.com/ujihisa/config/commit/a1d5e08464f2679b4e156f6ddc406191dd2d90b4)存在する。
+
+history
+		https://github.com/thinca/vim-unite-history
+		Vimのヒストリをunite.vimのインタフェースで実行できるsourceである。
+		作者はthinca氏。
+
+qflist
+		https://github.com/soh335/unite-qflist
+		VimのQuickFixをunite.vimのインタフェースで実行できるsourceである。
+		作者はsoh335氏。
+
+		:Unite qflist -no-quit
+
+		とすると、選択してもuniteが終了しない。
