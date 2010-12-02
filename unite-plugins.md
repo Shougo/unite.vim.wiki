@@ -94,3 +94,8 @@ qflist
 		:Unite qflist -no-quit
 
 		とすると、選択してもuniteが終了しない。
+
+grep
+		https://github.com/Sixeight/unite-grep
+		grepをunite.vimのインタフェースで実行できるsourceである。
+		作者はSixeight氏。
