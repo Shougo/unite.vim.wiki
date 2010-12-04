@@ -79,7 +79,13 @@ remotefile
 
 neco
 		unite上で猫を表示するためのsourceである。neocomplcacheに依存。
-		作者はujihisa氏。彼の~/.vimrcにて[ひそかに](https://github.com/ujihisa/config/commit/a1d5e08464f2679b4e156f6ddc406191dd2d90b4)存在する。
+		作者はujihisa氏。彼の~/.vimrcにて存在する。
+		https://github.com/ujihisa/config/commit/a1d5e08464f2679b4e156f6ddc406191dd2d90b4
+		なお、Emacsのanythingにも移植された。
+
+rake
+		Make for Ruby; rakeを快適に使うためのsourceである。タスク一覧、オプションの確認など。
+		作者はujihisa氏。現在プライベートβ版のみが存在する。
 
 history
 		https://github.com/thinca/vim-unite-history
