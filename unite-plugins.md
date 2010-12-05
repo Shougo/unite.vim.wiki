@@ -105,3 +105,8 @@ grep
 		https://github.com/Sixeight/unite-grep
 		grepをunite.vimのインタフェースで実行できるsourceである。
 		作者はSixeight氏。
+
+gem
+		https://github.com/ujihisa/unite-gem
+		RubyGems のパッケージを検索やインストールすることのできるsourceである。
+		作者はujihisa氏。
