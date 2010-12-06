@@ -110,3 +110,12 @@ gem
 		https://github.com/ujihisa/unite-gem
 		RubyGems のパッケージを検索やインストールすることのできるsourceである。
 		作者はujihisa氏。
+
+qf
+		https://github.com/sgur/unite-qf
+		VimのQuickFixをunite.vimのインタフェースで実行できるsourceである。
+		unite-qflistと同様だが、こちらのほうが高機能。
+		作者はsgur氏。
+		
+		導入記事(日本語)：
+		http://sgur.posterous.com/quickfixunitevimsource
