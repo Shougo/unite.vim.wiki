@@ -2,7 +2,7 @@
 ## neocomplcache対応
 ## tags_includeのsource
 ## unite-launcher
-## メッセージ表示
+## メッセージ表示インタフェース
 ## unite-resume
 ## unite-action
 ## uniteによる各種選択のためのインタフェース
