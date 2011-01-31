@@ -1,12 +1,12 @@
 # Ver.1.1以降で実装すること
-## neocomplcache対応
-## tags_includeのsource
-## unite-launcher
-## メッセージ表示インタフェース
-## unite-resume
-## unite-action
-## uniteによる各種選択のためのインタフェース
-## uniteの補完インタフェース
-## 非同期候補取得
-## sorter, matcherのカスタマイズ
-## ツリー表示のサポート
+## neocomplcache対応(優先度：A)
+## tags_includeのsource(優先度：D)
+## unite-launcher(優先度：D)
+## メッセージ表示インタフェース(優先度：C)
+## unite-resume(優先度：D)
+## unite-action(優先度：D)
+## uniteによる各種選択のためのインタフェース(優先度：C)
+## uniteの補完インタフェース(優先度：A)
+## 非同期候補取得(優先度：A)
+## sorter, matcherのカスタマイズ(優先度：C)
+## ツリー表示のサポート(優先度：C)
