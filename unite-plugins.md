@@ -119,3 +119,9 @@ qf
 		
 		導入記事(日本語)：
 		http://sgur.posterous.com/quickfixunitevimsource
+
+session
+		https://github.com/tungd/unite-session
+		Vimのsessionをunite.vimのインタフェースで操作できる。
+		updateやdeleteといったアクションを実装する予定らしい。
+		作者はTung Dao氏。外国の方が作成した、初めてのunite sourceであると思われる。
