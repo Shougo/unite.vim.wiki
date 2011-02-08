@@ -5,6 +5,5 @@
 ## unite-resume(優先度：D)
 ## unite-action(優先度：D)
 ## uniteによる各種選択のためのインタフェース(優先度：C)
-## 非同期候補取得(優先度：A)
 ## sorter, matcherのカスタマイズ(優先度：C)
 ## ツリー表示のサポート(優先度：C)
