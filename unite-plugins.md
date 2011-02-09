@@ -26,7 +26,7 @@ outline
 
 colorscheme	
 		https://github.com/ujihisa/unite-colorscheme
-		colorschemeを変更するsourceである。
+		colorschemeを変更するsourceである。previewに対応している。
 		作者はujihisa氏。
 
 font
