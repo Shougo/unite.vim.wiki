@@ -125,3 +125,7 @@ session
 		Vimのsessionをunite.vimのインタフェースで操作できる。
 		updateやdeleteといったアクションを実装する予定らしい。
 		作者はTung Dao氏。外国の方が作成した、初めてのunite sourceであると思われる。
+
+svn
+                https://github.com/kmnk/vim-unite-svn
+                uniteを用いて、Subversionの各種操作を行う。現在、diff, status, blameといったsourceがある。
