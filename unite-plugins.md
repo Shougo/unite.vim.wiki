@@ -128,4 +128,6 @@ session
 
 svn
                 https://github.com/kmnk/vim-unite-svn
-                uniteを用いて、Subversionの各種操作を行う。現在、diff, status, blameといったsourceがある。
+                uniteを用いて、Subversionの各種操作を行う。
+                現在、diff, status, blameといったsourceがある。
+                作者はkmnk氏。
