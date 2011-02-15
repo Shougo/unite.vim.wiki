@@ -12,8 +12,8 @@ help
 		" Execute help by cursor keyword.
 		nnoremap <silent> g<C-h>  :<C-u>UniteWithCursorWord help<CR>
 
-tags	
-		https://github.com/tsukkee/unite-tags
+tag
+		https://github.com/tsukkee/unite-tag
 		タグファイルを検索するsourceである。
 		作者はtsukkee氏。
 
