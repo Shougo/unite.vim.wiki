@@ -1,7 +1,6 @@
-# Ver.1.1以降で実装すること
+# Ver.2.0以降で実装すること
 ## tags_includeのsource(優先度：D)
 ## unite-launcher(優先度：D)
 ## unite-resume(優先度：D)
-## unite-action(優先度：D)
 ## uniteによる各種選択のためのインタフェース(優先度：C)
 ## ツリー表示のサポート(優先度：C)
