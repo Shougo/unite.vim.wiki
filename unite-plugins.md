@@ -1,6 +1,6 @@
 ここでは、作者以外の手により作成されたsourceについて紹介を行う。
 
-help
+unite-help
 		https://github.com/tsukkee/unite-help
 		ヘルプを検索するsourceである。
 		作者はtsukkee氏。
@@ -12,35 +12,36 @@ help
 		" Execute help by cursor keyword.
 		nnoremap <silent> g<C-h>  :<C-u>UniteWithCursorWord help<CR>
 
-tag
+unite-tag
 		https://github.com/tsukkee/unite-tag
 		タグファイルを検索するsourceである。
 		作者はtsukkee氏。
 
-outline		
+unite-outline		
 		https://github.com/h1mesuke/unite-outline
 		ソースファイルを解析し、アウトラインを表示するsourceである。
 		標準で多数のファイルタイプに対応しており、ユーザーが自由に拡張
 		できる。
 		作者はh1mesuke氏。
 
-colorscheme	
+unite-colorscheme	
 		https://github.com/ujihisa/unite-colorscheme
 		colorschemeを変更するsourceである。previewに対応している。
+                --auto-previewと組み合わせると便利かもしれない。
 		作者はujihisa氏。
 
-font
+unite-font
 		https://github.com/ujihisa/unite-font
 		fontを変更するsourceである。
 		作者はujihisa氏。
 
-locate
+unite-locate
 		https://github.com/ujihisa/unite-locate
 		locateコマンドを用いてファイルを検索するsourceである。
 		locateコマンドがインストールされていない場合、動作しない。
 		作者はujihisa氏。
 
-everything
+unite-everything
 		https://github.com/sgur/unite-everything
 		everythingを用いて検索するsourceである。
 		当然Windows環境でしか動作しない。
@@ -49,50 +50,50 @@ everything
 		導入記事(日本語)：
 		http://sgur.posterous.com/vimuniteeverythingsource
 
-mark
+unite-mark
 		https://github.com/tacroe/unite-mark
 		対象のmarkにジャンプするsourceである。
 		作者はtacroe氏。
 
-alias
+unite-alias
 		https://github.com/tacroe/unite-alias
 		sourceのargsを固定化したものをsourceとして登録する、特殊な
 		sourceである。
 		作者はtacroe氏。
 
-script
+unite-script
 		https://github.com/hakobe/unite-script
 		Vim script以外のスクリプト言語で簡単なuniteのsourceを作成し、そ
 		れを呼び出すことができるsourceである。
 		作者はhakobe氏。
 
-git_grep
+unite-git_grep
 		https://github.com/sgur/unite-git_grep
 		git-grepでの検索をuniteで行うsourceである。
 		作者はsgur氏。
 
-remotefile
+unite-remotefile
 		https://github.com/mattn/unite-remotefile
 		別のVimが開いているファイルを開くことができるsourceである。
 		has('clientserver')が必須。
 		作者はmattn氏。
 
-neco
+unite-neco
 		unite上で猫を表示するためのsourceである。neocomplcacheに依存。
 		作者はujihisa氏。彼の~/.vimrcにて存在する。
 		https://github.com/ujihisa/config/commit/a1d5e08464f2679b4e156f6ddc406191dd2d90b4
 		なお、Emacsのanythingにも移植された。
 
-rake
+unite-rake
 		Make for Ruby; rakeを快適に使うためのsourceである。タスク一覧、オプションの確認など。
 		作者はujihisa氏。現在プライベートβ版のみが存在する。
 
-history
+unite-history
 		https://github.com/thinca/vim-unite-history
 		Vimのヒストリをunite.vimのインタフェースで実行できるsourceである。
 		作者はthinca氏。
 
-qflist
+unite-qflist
 		https://github.com/soh335/unite-qflist
 		VimのQuickFixをunite.vimのインタフェースで実行できるsourceである。
 		作者はsoh335氏。
@@ -101,17 +102,19 @@ qflist
 
 		とすると、選択してもuniteが終了しない。
 
-grep
+unite-grep
 		https://github.com/Sixeight/unite-grep
 		grepをunite.vimのインタフェースで実行できるsourceである。
 		作者はSixeight氏。
+		Shougoがforkした版では、非同期実行に対応している。
+		ただし、vimprocが必要だ。
 
-gem
+unite-gem
 		https://github.com/ujihisa/unite-gem
 		RubyGems のパッケージを検索やインストールすることのできるsourceである。
 		作者はujihisa氏。
 
-qf
+unite-qf
 		https://github.com/sgur/unite-qf
 		VimのQuickFixをunite.vimのインタフェースで実行できるsourceである。
 		unite-qflistと同様だが、こちらのほうが高機能。
@@ -120,14 +123,30 @@ qf
 		導入記事(日本語)：
 		http://sgur.posterous.com/quickfixunitevimsource
 
-session
+unite-session
 		https://github.com/tungd/unite-session
 		Vimのsessionをunite.vimのインタフェースで操作できる。
 		updateやdeleteといったアクションを実装する予定らしい。
 		作者はTung Dao氏。外国の方が作成した、初めてのunite sourceであると思われる。
 
-svn
+unite-svn
 		https://github.com/kmnk/vim-unite-svn
 		uniteを用いて、Subversionの各種操作を行う。
 		現在、diff, status, blameといったsourceがある。
 		作者はkmnk氏。
+
+unite-rails
+		https://github.com/basyura/unite-rails
+		railsプロジェクト内であれば「models」「controllers」「views」などにあるファイル一覧を表示して選択できる。
+		作者はbasyura氏。
+
+unite-cake
+		https://github.com/basyura/unite-rails
+		cakePHPをunite.vimより扱う。
+		作者はoppara氏。
+
+unite-zf, unite-sf2
+		https://github.com/heavenshell/unite-zf
+		https://github.com/heavenshell/unite-sf2
+		Zend Framework と Symfony2 関連のファイルを表示する。
+		作者はheavenshell氏。
