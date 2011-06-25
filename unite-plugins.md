@@ -108,6 +108,7 @@ unite-grep
 		作者はSixeight氏。
 		Shougoがforkした版では、非同期実行に対応している。
 		ただし、vimprocが必要だ。
+                最近unite.vimの本体にマージされた。
 
 unite-gem
 		https://github.com/ujihisa/unite-gem
