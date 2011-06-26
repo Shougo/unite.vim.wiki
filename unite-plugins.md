@@ -1,16 +1,18 @@
 ここでは、作者以外の手により作成されたsourceについて紹介を行う。
 
-unite-help
-		https://github.com/tsukkee/unite-help
-		ヘルプを検索するsourceである。
-		作者はtsukkee氏。
+*unite-help
+https://github.com/tsukkee/unite-help
+ヘルプを検索するsourceである。
+作者はtsukkee氏。
 
-		設定例:
+設定例:
 
-		" Execute help.
-		nnoremap <C-h>  :<C-u>Unite -start-insert help<CR>
-		" Execute help by cursor keyword.
-		nnoremap <silent> g<C-h>  :<C-u>UniteWithCursorWord help<CR>
+`
+" Execute help.
+nnoremap <C-h>  :<C-u>Unite -start-insert help<CR>
+" Execute help by cursor keyword.
+nnoremap <silent> g<C-h>  :<C-u>UniteWithCursorWord help<CR>
+`
 
 unite-tag
 		https://github.com/tsukkee/unite-tag
