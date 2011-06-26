@@ -7,12 +7,10 @@ https://github.com/tsukkee/unite-help
 
 設定例:
 
-`
-" Execute help.
-nnoremap <C-h>  :<C-u>Unite -start-insert help<CR>
-" Execute help by cursor keyword.
-nnoremap <silent> g<C-h>  :<C-u>UniteWithCursorWord help<CR>
-`
+    " Execute help.
+    nnoremap <C-h>  :<C-u>Unite -start-insert help<CR>
+    " Execute help by cursor keyword.
+    nnoremap <silent> g<C-h>  :<C-u>UniteWithCursorWord help<CR>
 
 unite-tag
 		https://github.com/tsukkee/unite-tag
