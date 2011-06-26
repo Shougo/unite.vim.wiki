@@ -77,38 +77,38 @@ Vim script以外のスクリプト言語で簡単なuniteのsourceを作成し�
 れを呼び出すことができるsourceである。
 作者はhakobe氏。
 
-# unite-git_grep
-https://github.com/sgur/unite-git_grep
+## unite-git\_grep
+https://github.com/sgur/unite-git\_grep
 
 git-grepでの検索をuniteで行うsourceである。
 作者はsgur氏。
 
-# unite-remotefile
+## unite-remotefile
 https://github.com/mattn/unite-remotefile
 
 別のVimが開いているファイルを開くことができるsourceである。
 has('clientserver')が必須。
 作者はmattn氏。
 
-# unite-neco
+## unite-neco
 
 unite上で猫を表示するためのsourceである。neocomplcacheに依存。
 作者はujihisa氏。彼の~/.vimrcにて存在する。
 https://github.com/ujihisa/config/commit/a1d5e08464f2679b4e156f6ddc406191dd2d90b4
 なお、Emacsのanythingにも移植された。
 
-# unite-rake
+## unite-rake
 
 Make for Ruby; rakeを快適に使うためのsourceである。タスク一覧、オプションの確認など。
 作者はujihisa氏。現在プライベートβ版のみが存在する。
 
-# unite-history
+## unite-history
 https://github.com/thinca/vim-unite-history
 
 Vimのヒストリをunite.vimのインタフェースで実行できるsourceである。
 作者はthinca氏。
 
-# unite-qflist
+## unite-qflist
 https://github.com/soh335/unite-qflist
 
 VimのQuickFixをunite.vimのインタフェースで実行できるsourceである。
@@ -118,7 +118,7 @@ VimのQuickFixをunite.vimのインタフェースで実行できるsourceであ
 
 とすると、選択してもuniteが終了しない。
 
-# unite-grep
+## unite-grep
 https://github.com/Sixeight/unite-grep
 
 grepをunite.vimのインタフェースで実行できるsourceである。
@@ -127,13 +127,13 @@ Shougoがforkした版では、非同期実行に対応している。
 ただし、vimprocが必要だ。
 最近unite.vimの本体にマージされた。
 
-# unite-gem
+## unite-gem
 https://github.com/ujihisa/unite-gem
 
 RubyGems のパッケージを検索やインストールすることのできるsourceである。
 作者はujihisa氏。
 
-# unite-qf
+## unite-qf
 https://github.com/sgur/unite-qf
 
 VimのQuickFixをunite.vimのインタフェースで実行できるsourceである。
@@ -144,21 +144,21 @@ unite-qflistと同様だが、こちらのほうが高機能。
 
 http://sgur.posterous.com/quickfixunitevimsource
 
-# unite-session
+## unite-session
 https://github.com/tungd/unite-session
 
 Vimのsessionをunite.vimのインタフェースで操作できる。
 updateやdeleteといったアクションを実装する予定らしい。
 作者はTung Dao氏。外国の方が作成した、初めてのunite sourceであると思われる。
 
-# unite-svn
+## unite-svn
 https://github.com/kmnk/vim-unite-svn
 
 uniteを用いて、Subversionの各種操作を行う。
 現在、diff, status, blameといったsourceがある。
 作者はkmnk氏。
 
-# unite-rails
+## unite-rails
 https://github.com/basyura/unite-rails
 
 railsプロジェクト内であれば「models」「controllers」「views」などにあるファイル一覧を表示して選択できる。
@@ -177,3 +177,18 @@ https://github.com/heavenshell/unite-sf2
 
 Zend Framework と Symfony2 関連のファイルを表示する。
 作者はheavenshell氏。
+
+## unite-lines
+https://github.com/t9md/vim-unite-lines
+
+uniteで現在のバッファを行検索する。
+/の代わりとなる。
+
+## unite-ack
+https://github.com/t9md/vim-unite-ack
+
+uniteでack検索できる。
+本来なら、unite-grepのオプションを変更すればackにも対応できるはずなのだが、
+ackの挙動の関係上、ackはvimprocでうまく動作しないため、ackは未対応となってしまっている。
+こちらはsystem()を用いているのでうまく動作する。
+ただしWindows環境ではDos窓が出てくる上に、非同期ではない。
