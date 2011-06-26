@@ -183,6 +183,7 @@ https://github.com/t9md/vim-unite-lines
 
 uniteで現在のバッファを行検索する。
 /の代わりとなる。
+作者はt9md氏。改良され、unite.vim本体に統合された。
 
 ## unite-ack
 https://github.com/t9md/vim-unite-ack
@@ -192,3 +193,4 @@ uniteでack検索できる。
 ackの挙動の関係上、ackはvimprocでうまく動作しないため、ackは未対応となってしまっている。
 こちらはsystem()を用いているのでうまく動作する。
 ただしWindows環境ではDos窓が出てくる上に、非同期ではない。
+作者はt9md氏。
