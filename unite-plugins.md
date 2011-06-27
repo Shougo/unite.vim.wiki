@@ -194,3 +194,9 @@ ackの挙動の関係上、ackはvimprocでうまく動作しないため、ack�
 こちらはsystem()を用いているのでうまく動作する。
 ただしWindows環境ではDos窓が出てくる上に、非同期ではない。
 作者はt9md氏。
+
+# unite-launch
+https://github.com/ujihisa/unite-launch
+
+uniteで外部コマンドを[quickrun](https://github.com/thinca/vim-quickrun)を用いて実行する。
+作者はujihisa氏。
