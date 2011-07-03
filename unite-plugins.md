@@ -183,7 +183,7 @@ https://github.com/t9md/vim-unite-lines
 
 uniteで現在のバッファを行検索する。
 /の代わりとなる。
-作者はt9md氏。改良され、unite.vim本体に統合された。
+作者はt9md氏。改良され、lines sourceとしてunite.vim本体に統合された。
 
 ## unite-ack
 https://github.com/t9md/vim-unite-ack
