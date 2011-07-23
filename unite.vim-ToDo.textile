@@ -5,3 +5,4 @@
 ## ツリー表示のサポート(優先度：C)
 ## unite-build
 ## unite.vimとvimfilerの融合(Ver.3)
+## unite-ssh
