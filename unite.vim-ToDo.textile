@@ -1,8 +1,6 @@
-# Ver.2.0以降で実装すること
+# Ver.3.0以降で実装すること
 ## tags_includeのsource(優先度：D)
-## unite-launcher(優先度：D)
 ## uniteによる各種選択のためのインタフェース(優先度：C)
-## ツリー表示のサポート(優先度：C)
+## メニューのサポート
 ## unite-build
-## unite.vimとvimfilerの融合(Ver.3)
-## unite-ssh
+## unite-ssh(ujihisaさんに任せる)
