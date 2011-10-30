@@ -205,7 +205,12 @@ uniteで外部コマンドを[quickrun](https://github.com/thinca/vim-quickrun)�
 
 uniteでGUIのVimの半透明度を調整するためのプラギンである。現在、MacVimでのみ動作確認がなされている。
 作者はujihisa氏。彼の~/.vimrcにて存在する。
-https://github.com/ujihisa/config/blob/master/_vimrc#L1494
+<https://github.com/ujihisa/config/blob/master/_vimrc#L1494>
 
 使い方は`:Unite transparency`ではなく`:Unite transparency -auto-preview`が推奨されている。
 uniteのスライドバーとしてのインタフェースの新しい未来を提唱したプラギンとも言われている。
+
+## quicklearn
+https://github.com/ujihisa/quicklearn
+
+quickrun.vimのプラギンだが、uniteプラギンとして実装されている。基本的に候補は一つだが、たまに複数個の候補を扱うこともあるため、`-immediately`オプションを有効活用している事例といえよう。
