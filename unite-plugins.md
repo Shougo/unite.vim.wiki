@@ -214,3 +214,8 @@ uniteのスライドバーとしてのインタフェースの新しい未来を
 https://github.com/ujihisa/quicklearn
 
 quickrun.vimのプラギンだが、uniteプラギンとして実装されている。基本的に候補は一つだが、たまに複数個の候補を扱うこともあるため、`-immediately`オプションを有効活用している事例といえよう。
+
+## vim_hacks
+https://github.com/choplin/unite-vim_hacks
+
+unite.vimでVim Hacksを閲覧するプラグイン。候補に日本語が含まれているので、matcher-migemoと連携させると良いだろう。
