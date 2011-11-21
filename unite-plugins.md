@@ -1,4 +1,4 @@
-ここでは、作者以外の手により作成されたsourceについて紹介を行う。
+ここでは、作者以外の手により作成されたsourceなどについて紹介を行う。
 
 ## unite-help
 https://github.com/tsukkee/unite-help
@@ -17,7 +17,7 @@ https://github.com/tsukkee/unite-help
 https://github.com/tsukkee/unite-tag
 
 タグファイルを検索するsourceである。
-作者はtsukkee氏。
+作者はtsukkee氏とthinca氏。
 
 ## unite-outline
 https://github.com/h1mesuke/unite-outline
@@ -150,6 +150,8 @@ https://github.com/tungd/unite-session
 Vimのsessionをunite.vimのインタフェースで操作できる。
 updateやdeleteといったアクションを実装する予定らしい。
 作者はTung Dao氏。外国の方が作成した、初めてのunite sourceであると思われる。
+ただし、Ver.3.0より標準でunite-session sourceが追加された。
+おそらく、そちらを使ったほうが良い。こちらにはdeleteやedit actionも実装されている。
 
 ## unite-svn
 https://github.com/kmnk/vim-unite-svn
