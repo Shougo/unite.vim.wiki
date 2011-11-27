@@ -167,7 +167,7 @@ railsプロジェクト内であれば「models」「controllers」「views」�
 作者はbasyura氏。
 
 ## unite-cake
-https://github.com/basyura/unite-rails
+https://github.com/oppara/vim-unite-cake
 
 cakePHPをunite.vimより扱う。
 作者はoppara氏。
