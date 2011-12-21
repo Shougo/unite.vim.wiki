@@ -221,3 +221,9 @@ quickrun.vimのプラギンだが、uniteプラギンとして実装されてい
 https://github.com/choplin/unite-vim_hacks
 
 unite.vimでVim Hacksを閲覧するプラグイン。候補に日本語が含まれているので、matcher-migemoと連携させると良いだろう。
+
+## haskellimport
+
+https://github.com/ujihisa/unite-haskellimport
+
+Haskellでimport文をラクに書くためのもの。詳しくは <http://vim-users.jp/2011/12/hack241/> を参照されたし。
