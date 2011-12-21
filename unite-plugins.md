@@ -180,7 +180,8 @@ https://github.com/heavenshell/unite-sf2
 Zend Framework と Symfony2 関連のファイルを表示する。
 作者はheavenshell氏。
 
-## unite-lines
+## (unite-lines)
+
 https://github.com/t9md/vim-unite-lines
 
 uniteで現在のバッファを行検索する。
@@ -188,6 +189,7 @@ uniteで現在のバッファを行検索する。
 作者はt9md氏。改良され、lines sourceとしてunite.vim本体に統合された。
 
 ## unite-ack
+
 https://github.com/t9md/vim-unite-ack
 
 uniteでack検索できる。
@@ -198,6 +200,7 @@ ackの挙動の関係上、ackはvimprocでうまく動作しないため、ack�
 作者はt9md氏。
 
 ## unite-launch
+
 https://github.com/ujihisa/unite-launch
 
 uniteで外部コマンドを[quickrun](https://github.com/thinca/vim-quickrun)を用いて実行する。
@@ -213,6 +216,7 @@ uniteでGUIのVimの半透明度を調整するためのプラギンである。
 uniteのスライドバーとしてのインタフェースの新しい未来を提唱したプラギンとも言われている。
 
 ## quicklearn
+
 https://github.com/ujihisa/quicklearn
 
 quickrun.vimのプラギンだが、uniteプラギンとして実装されている。基本的に候補は一つだが、たまに複数個の候補を扱うこともあるため、`-immediately`オプションを有効活用している事例といえよう。
@@ -227,3 +231,6 @@ unite.vimでVim Hacksを閲覧するプラグイン。候補に日本語が含�
 https://github.com/ujihisa/unite-haskellimport
 
 Haskellでimport文をラクに書くためのもの。詳しくは <http://vim-users.jp/2011/12/hack241/> を参照されたし。
+`:UniteWithCursorWord`と`-immediately`を組み合わせて使うと便利とのこと。
+
+作者はujihisa氏。
