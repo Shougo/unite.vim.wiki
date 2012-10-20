@@ -118,15 +118,6 @@ VimのQuickFixをunite.vimのインタフェースで実行できるsourceであ
 
 とすると、選択してもuniteが終了しない。
 
-## unite-grep
-https://github.com/Sixeight/unite-grep
-
-grepをunite.vimのインタフェースで実行できるsourceである。
-作者はSixeight氏。
-Shougoがforkした版では、非同期実行に対応している。
-ただし、vimprocが必要だ。
-最近unite.vimの本体にマージされた。
-
 ## unite-gem
 https://github.com/ujihisa/unite-gem
 
@@ -234,3 +225,15 @@ Haskellでimport文をラクに書くためのもの。詳しくは <http://vim-
 `:UniteWithCursorWord`と`-immediately`を組み合わせて使うと便利とのこと。
 
 作者はujihisa氏。
+
+# obsolete unite plugins
+
+## unite-grep
+https://github.com/Sixeight/unite-grep
+
+grepをunite.vimのインタフェースで実行できるsourceである。
+作者はSixeight氏。
+Shougoがforkした版では、非同期実行に対応している。
+ただし、vimprocが必要だ。
+
+→ unite.vimの本体にマージされた。
