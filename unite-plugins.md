@@ -157,6 +157,12 @@ https://github.com/basyura/unite-rails
 railsプロジェクト内であれば「models」「controllers」「views」などにあるファイル一覧を表示して選択できる。
 作者はbasyura氏。
 
+## unite-grails
+https://github.com/nobeans/unite-grails
+
+Grailsプロジェクト内であれば「domain」「controller」「view」などにあるファイル一覧を表示して選択できる。
+作者はnobeans氏。
+
 ## unite-cake
 https://github.com/oppara/vim-unite-cake
 
