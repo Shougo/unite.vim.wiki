@@ -26,7 +26,7 @@ https://github.com/h1mesuke/unite-outline
 標準で多数のファイルタイプに対応しており、ユーザーが自由に拡張
 できる。
 作者はh1mesuke氏。
-2013年3月現在作者の活動が見られず、連絡も取れていないそうなので
+2013年3月現在、メンテされておらず連絡も取れていないそうなので、
 Shougo氏がforkした版を使うと良い。  
 https://github.com/Shougo/unite-outline
 
