@@ -144,7 +144,11 @@ https://github.com/tungd/unite-session
 Vimのsessionをunite.vimのインタフェースで操作できる。
 updateやdeleteといったアクションを実装する予定らしい。
 作者はTung Dao氏。外国の方が作成した、初めてのunite sourceであると思われる。
-ただし、Ver.3.0より標準でunite-session sourceが追加された。
+
+unite.vim作者が作成したセッションプラグインも存在する。
+
+https://github.com/Shougo/unite-session
+
 おそらく、そちらを使ったほうが良い。こちらにはdeleteやedit actionも実装されている。
 
 ## unite-svn
