@@ -239,6 +239,14 @@ Haskellでimport文をラクに書くためのもの。詳しくは <http://vim-
 
 作者はujihisa氏。
 
+## unite-equery
+
+Gentoo Linuxなでど主に用いられるパッケージマネージャのPortageのためのツールequeryをvimから便利に使うためのunite source。
+
+https://github.com/ujihisa/unite-equery
+
+作者はujihisa氏。
+
 # obsolete unite plugins
 
 ## unite-grep
