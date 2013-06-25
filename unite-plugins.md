@@ -136,7 +136,7 @@ unite-qflistと同様だが、こちらのほうが高機能。
 
 導入記事(日本語)：
 
-http://sgur.posterous.com/quickfixunitevimsource
+http://sgur.tumblr.com/post/20964494874/quickfix-unite-vim-source
 
 ## unite-session
 https://github.com/tungd/unite-session
