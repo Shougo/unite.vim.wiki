@@ -58,7 +58,7 @@ everythingを用いて検索するsourceである。
 作者はsgur氏。
 
 導入記事(日本語)：
-http://sgur.posterous.com/vimuniteeverythingsource
+http://sgur.tumblr.com/post/20964351673/vim-unite-everything-source
 
 ## unite-mark
 https://github.com/tacroe/unite-mark
