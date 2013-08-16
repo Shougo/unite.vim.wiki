@@ -247,6 +247,11 @@ https://github.com/ujihisa/unite-equery
 
 作者はujihisa氏。
 
+## unite-file-vcs
+https://github.com/m2mdas/unite-file-vcs
+
+Provides VCS file-list source.
+
 # obsolete unite plugins
 
 ## unite-grep
