@@ -252,6 +252,11 @@ https://github.com/m2mdas/unite-file-vcs
 
 Provides VCS file-list source.
 
+## unite-radio.vim
+https://github.com/klen/unite-radio.vim
+
+Play a internet radiostations.
+
 # obsolete unite plugins
 
 ## unite-grep
