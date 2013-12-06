@@ -8,10 +8,12 @@ https://github.com/tsukkee/unite-help
 
 設定例:
 
-    " Execute help.
-    nnoremap <C-h>  :<C-u>Unite -start-insert help<CR>
-    " Execute help by cursor keyword.
-    nnoremap <silent> g<C-h>  :<C-u>UniteWithCursorWord help<CR>
+```vim
+" Execute help.
+nnoremap <C-h>  :<C-u>Unite -start-insert help<CR>
+" Execute help by cursor keyword.
+nnoremap <silent> g<C-h>  :<C-u>UniteWithCursorWord help<CR>
+```
 
 ## unite-tag
 https://github.com/tsukkee/unite-tag
@@ -116,9 +118,9 @@ https://github.com/soh335/unite-qflist
 
 VimのQuickFixをunite.vimのインタフェースで実行できるsourceである。
 作者はsoh335氏。
-
-		:Unite qflist -no-quit
-
+```
+:Unite qflist -no-quit
+```
 とすると、選択してもuniteが終了しない。
 
 ## unite-gem
@@ -248,6 +250,12 @@ Provides VCS file-list source.
 https://github.com/klen/unite-radio.vim
 
 Play a internet radiostations.
+
+## unite-gist
+https://github.com/mattn/unite-gist
+
+[Gist](https://gist.github.com/)を便利に扱えるsource。
+[Gist.vim](https://github.com/mattn/gist-vim)に依存。
 
 # obsolete unite plugins
 
