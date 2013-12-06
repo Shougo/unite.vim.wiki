@@ -184,14 +184,6 @@ https://github.com/heavenshell/unite-sf2
 Zend Framework と Symfony2 関連のファイルを表示する。
 作者はheavenshell氏。
 
-## (unite-lines)
-
-https://github.com/t9md/vim-unite-lines
-
-uniteで現在のバッファを行検索する。
-/の代わりとなる。
-作者はt9md氏。改良され、lines sourceとしてunite.vim本体に統合された。
-
 ## unite-ack
 
 https://github.com/t9md/vim-unite-ack
@@ -268,3 +260,11 @@ Shougoがforkした版では、非同期実行に対応している。
 ただし、vimprocが必要だ。
 
 → unite.vimの本体にマージされた。
+
+## unite-lines
+
+https://github.com/t9md/vim-unite-lines
+
+uniteで現在のバッファを行検索する。
+/の代わりとなる。
+作者はt9md氏。改良され、lines sourceとしてunite.vim本体に統合された。
