@@ -276,3 +276,9 @@ https://github.com/t9md/vim-unite-lines
 uniteで現在のバッファを行検索する。
 /の代わりとなる。
 作者はt9md氏。改良され、lines sourceとしてunite.vim本体に統合された。
+
+## vim-unite-id
+
+https://github.com/tex/vim-unite-id
+
+ID utils (http://www.gnu.org/software/idutils)
