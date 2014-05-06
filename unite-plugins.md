@@ -257,6 +257,12 @@ https://github.com/mattn/unite-gist
 [Gist](https://gist.github.com/)を便利に扱えるsource。
 [Gist.vim](https://github.com/mattn/gist-vim)に依存。
 
+## vim-unite-id
+
+https://github.com/tex/vim-unite-id
+
+ID utils (http://www.gnu.org/software/idutils)
+
 # obsolete unite plugins
 
 ## unite-grep
@@ -276,9 +282,3 @@ https://github.com/t9md/vim-unite-lines
 uniteで現在のバッファを行検索する。
 /の代わりとなる。
 作者はt9md氏。改良され、lines sourceとしてunite.vim本体に統合された。
-
-## vim-unite-id
-
-https://github.com/tex/vim-unite-id
-
-ID utils (http://www.gnu.org/software/idutils)
