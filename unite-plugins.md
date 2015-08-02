@@ -263,6 +263,12 @@ https://github.com/tex/vim-unite-id
 
 ID utils (http://www.gnu.org/software/idutils)
 
+## unite-ref
+
+https://github.com/thinca/vim-ref
+
+vim-ref に同梱。
+
 # obsolete unite plugins
 
 ## unite-grep
