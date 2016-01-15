@@ -2,4 +2,4 @@ Welcome to the unite wiki!
 
 [[unite-plugins]]
 [[unite.vim-ToDo]]
-[[Pretty out put]]
+[[Pretty output]]
